@@ -10,18 +10,6 @@
 
 ---
 
-## 📱 Featured App
-
-**Slimora — Calorie Tracker** · 🟢 Live on Google Play
-
-Cross-platform health &amp; fitness tracker built with **Flutter** — calorie logging with macro breakdown, water intake, and weight tracking, all visualised with interactive charts.
-
-<a href="https://play.google.com/store/apps/details?id=com.zaitul.slimora">
-  <img alt="Get it on Google Play" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="56" />
-</a>
-
----
-
 ## 🧑‍💻 About Me
 
 - 🎓 Computer Science (Hons) graduate from **UiTM**
@@ -94,3 +82,15 @@ Cross-platform health &amp; fitness tracker built with **Flutter** — calorie l
     <img src="https://img.shields.io/badge/-Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
+
+---
+
+## 📱 Featured App
+
+**Slimora — Calorie Tracker** · 🟢 Live on Google Play
+
+Cross-platform health &amp; fitness tracker built with **Flutter** — calorie logging with macro breakdown, water intake, and weight tracking, all visualised with interactive charts.
+
+<a href="https://play.google.com/store/apps/details?id=com.zaitul.slimora">
+  <img alt="Get it on Google Play" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="56" />
+</a>
