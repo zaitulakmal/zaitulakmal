@@ -60,18 +60,6 @@
 
 ---
 
-## 🐍 Contribution Snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zaitulakmal/zaitulakmal/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zaitulakmal/zaitulakmal/output/github-snake.svg" />
-    <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/zaitulakmal/zaitulakmal/output/github-snake.svg" />
-  </picture>
-</p>
-
----
-
 ## 📱 Featured App
 
 **Slimora — Calorie Tracker** · 🟢 Live on Google Play
@@ -81,6 +69,18 @@ Cross-platform health &amp; fitness tracker built with **Flutter** — calorie l
 <a href="https://play.google.com/store/apps/details?id=com.zaitul.slimora">
   <img alt="Get it on Google Play" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="56" />
 </a>
+
+---
+
+## 🐍 Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zaitulakmal/zaitulakmal/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zaitulakmal/zaitulakmal/output/github-snake.svg" />
+    <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/zaitulakmal/zaitulakmal/output/github-snake.svg" />
+  </picture>
+</p>
 
 ---
 
