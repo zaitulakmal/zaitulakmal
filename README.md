@@ -62,7 +62,7 @@
 
 ## 📱 Featured App
 
-**Slimora — Calorie Tracker** · 🟢 Live on Google Play
+**Slimora — Calorie Tracker** 
 
 Cross-platform health &amp; fitness tracker built with **Flutter** — calorie logging with macro breakdown, water intake, and weight tracking, all visualised with interactive charts.
 
