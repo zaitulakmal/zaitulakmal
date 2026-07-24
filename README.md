@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Nur Zaitul Akmal 👋</h1>
+<h1 align="center">Hi, I'm Nur Zaitul Akmal</h1>
 
 <p align="center">
   <b>Full Stack Developer · Mobile & Web</b>
@@ -10,16 +10,16 @@
 
 ---
 
-## 🧑‍💻 About Me
+## About Me
 
-- 🎓 Computer Science (Hons) graduate from **UiTM**
-- 🔬 Research Assistant at **Universiti Malaya** 
-- 💼 Part-time Junior Developer at **Wariscan Sdn Bhd**
-- 📍 Based in Selangor, Malaysia
+- Computer Science (Hons) graduate from **UiTM**
+- Research Assistant at **Universiti Malaya** 
+- Part-time Junior Developer at **Wariscan Sdn Bhd**
+- Based in Selangor, Malaysia
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Languages**
 
@@ -60,7 +60,7 @@
 
 ---
 
-## 📱 Featured App
+## Featured App
 
 **Slimora — Calorie Tracker** 
 
@@ -72,7 +72,7 @@ Cross-platform health &amp; fitness tracker built with **Flutter** — calorie l
 
 ---
 
-## 🐍 Contribution Snake
+## Contribution Snake
 
 <p align="center">
   <picture>
@@ -84,7 +84,7 @@ Cross-platform health &amp; fitness tracker built with **Flutter** — calorie l
 
 ---
 
-## 📫 Connect With Me
+## Connect With Me
 
 <p align="center">
   <a href="https://linkedin.com/in/zaitulakmal">
