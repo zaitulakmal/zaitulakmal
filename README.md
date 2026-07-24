@@ -69,12 +69,12 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=zaitulakmal&show_icons=true&theme=default&hide_border=true&count_private=true" alt="GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zaitulakmal&layout=compact&theme=default&hide_border=true" alt="Top Languages" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=zaitulakmal&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zaitulakmal&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=zaitulakmal&theme=default&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=zaitulakmal&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
@@ -87,6 +87,30 @@
 | **IR Academy** | Role-based academic progress portal for Teachers, Students & Parents with live progress dashboards | Flutter · Firebase · fl_chart · Python |
 | **EchoLens** | Real-time face detection app with automated video playback for Muzium Telegraf Taiping | Flutter · TensorFlow Lite |
 | **DAWar System** | Web & database integration with a live Google Sheets backend | Flutter Web · Figma · Google Sheets API |
+
+---
+
+## 📜 Certifications
+
+- 🛡️ **Jr Penetration Tester** — TryHackMe
+- 📈 **Google Analytics Individual Qualification** — Google
+- 🗄️ **MySQL for Data Analysis** — LinkedIn Learning
+- 🎨 **CSS Layouts (Flexbox & Grid)** — LinkedIn Learning
+- 🌐 **WordPress SEO** — LinkedIn Learning
+- 💡 **Fundamentals of Digital Marketing** — Google
+- ⚙️ **Lean Six Sigma White Belt** — MSI
+
+---
+
+## 🐍 Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zaitulakmal/zaitulakmal/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zaitulakmal/zaitulakmal/output/github-snake.svg" />
+    <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/zaitulakmal/zaitulakmal/output/github-snake.svg" />
+  </picture>
+</p>
 
 ---
 
