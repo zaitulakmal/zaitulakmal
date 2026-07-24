@@ -13,7 +13,7 @@
 ## 🧑‍💻 About Me
 
 - 🎓 Computer Science (Hons) graduate from **UiTM**
-- 🔬 Research Assistant at **Universiti Malaya** — developing a web-based serious game for Health Science (KPT-funded PRGS research grant)
+- 🔬 Research Assistant at **Universiti Malaya** 
 - 💼 Part-time Junior Developer at **Wariscan Sdn Bhd**
 - 📍 Based in Selangor, Malaysia
 
