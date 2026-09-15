@@ -8,6 +8,10 @@
   <img src="https://komarev.com/ghpvc/?username=zaitulakmal&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
 </p>
 
+<p align="center">
+  <a href="https://zaitulakmal.github.io/"><b>🌐 zaitulakmal.github.io</b></a> — portfolio, projects &amp; CV
+</p>
+
 ---
 
 ## About Me
@@ -60,14 +64,22 @@
 
 ---
 
-## Featured App
+## Featured Apps
 
-**Slimora — Calorie Tracker** 
+**Slimora — Calorie Tracker**
 
 Cross-platform health &amp; fitness tracker built with **Flutter** — calorie logging with macro breakdown, water intake, and weight tracking, all visualised with interactive charts.
 
 <a href="https://play.google.com/store/apps/details?id=com.zaitul.slimora">
-  <img alt="Get it on Google Play" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="56" />
+  <img alt="Get Slimora on Google Play" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="56" />
+</a>
+
+**EduBuddy — Learning for Kids**
+
+Offline learning app for young children built with **Flutter** — read-aloud storybooks, letter tracing, drawing, quizzes and three mini-games, with a progress report for parents. &nbsp;[Source](https://github.com/zaitulakmal/EduBuddy)
+
+<a href="https://play.google.com/store/apps/details?id=com.zaitulakmal.edubuddy">
+  <img alt="Get EduBuddy on Google Play" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="56" />
 </a>
 
 ---
@@ -76,9 +88,9 @@ Cross-platform health &amp; fitness tracker built with **Flutter** — calorie l
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zaitulakmal/zaitulakmal/output/github-snake-dark.svg?v=2" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zaitulakmal/zaitulakmal/output/github-snake.svg?v=2" />
-    <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/zaitulakmal/zaitulakmal/output/github-snake.svg?v=2" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zaitulakmal/zaitulakmal/output/github-snake-dark.svg?v=3" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zaitulakmal/zaitulakmal/output/github-snake.svg?v=3" />
+    <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/zaitulakmal/zaitulakmal/output/github-snake.svg?v=3" />
   </picture>
 </p>
 
@@ -87,6 +99,9 @@ Cross-platform health &amp; fitness tracker built with **Flutter** — calorie l
 ## Connect With Me
 
 <p align="center">
+  <a href="https://zaitulakmal.github.io/">
+    <img src="https://img.shields.io/badge/-Portfolio-000000?style=flat&logo=githubpages&logoColor=white" alt="Portfolio" />
+  </a>
   <a href="https://linkedin.com/in/zaitulakmal">
     <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
